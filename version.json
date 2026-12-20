@@ -1,7 +1,7 @@
 {
-  "version": 15,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/yggris/yggris/releases/download/v1.5/PBSv1.apk",
+  "version": 16,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/yggris/yggris/releases/download/v1.6/PBSv1.apk",
   "catatan": "edit lebar meteran",
   "wajibSetelahJam": 24
 }
