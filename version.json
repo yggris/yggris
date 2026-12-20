@@ -1,7 +1,7 @@
 {
-  "version": 14,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/yggris/yggris/releases/download/v1.4/PBSv1.apk",
-  "catatan": "Pindah ke akun GitHub baru",
+  "version": 15,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/yggris/yggris/releases/download/v1.5/PBSv1.apk",
+  "catatan": "edit lebar meteran",
   "wajibSetelahJam": 24
 }
